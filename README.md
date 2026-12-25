@@ -2,13 +2,31 @@
 
 **Computer Science Student · Software Developer**
 
-Third-year B.Tech student at JIIT, Noida.
-Interested in backend engineering, problem-solving
-and building practical software products.
+Third-year B.Tech student at JIIT, Noida. Interested in backend engineering, problem-solving and building practical software products.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/shashwat-anand-jiit/))
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](YOUR_LEETCODE_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swatan-28)
+
+---
+
+## 🚀 Featured Project
+
+### [AnandCode](https://github.com/feinedtepis/AnandCode)
+
+Company-wise coding practice platform with an automated C++ judging system.
+
+| 240K+ | C++ |
+| :---: | :---: |
+| Integrated test cases | Custom execution engine |
+
+- Automated code submission and judging
+- Multiple output validation strategies
+- Company-wise problem filtering
+
+**Tech Stack:** Node.js, Express.js, PostgreSQL, Python and C++
+
+[View Repository](https://github.com/feinedtepis/AnandCode)
 
 ---
 
@@ -45,25 +63,3 @@ and building practical software products.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🚀 Featured Project
-
-### [AnandCode](https://github.com/feinedtepis/AnandCode)
-
-Company-wise coding practice platform with an
-automated C++ judging system.
-
-| 240K+ | C++ |
-| :---: | :---: |
-| Integrated test cases | Custom execution engine |
-
-- Automated code submission and judging
-- Multiple output validation strategies
-- Company-wise problem filtering
-
-**Tech Stack:** Node.js, Express.js, PostgreSQL,
-Python and C++
-
-[View Repository](https://github.com/feinedtepis/AnandCode)
